@@ -5,7 +5,7 @@
 # Lo que esta imagen NO resuelve, a propósito: la URL, el usuario y la contraseña de la base de datos
 # llegan por entorno (`DB_URL`, `DB_USERNAME`, `DB_PASSWORD`); el perfil `local-preview` no se activa
 # aquí; y OIDC sigue cerrado hasta la configuración aprobada por DTIC.
-FROM maven:3-eclipse-temurin-25 AS build
+FROM maven:3-eclipse-temurin-26 AS build
 WORKDIR /build
 COPY pom.xml ./
 COPY src ./src
